@@ -1,0 +1,1 @@
+Como está planejado o projeto e sobre as TAG, como usa-las.
