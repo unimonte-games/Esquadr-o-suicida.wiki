@@ -1,4 +1,3 @@
-# Gestao 
 
 ### Escolha de Grupo
  O grupo inicial era apenas Jordan e Sabrynna, pois eles sempre fazem os projetos juntos e foi  partir deles que surgiu a equipe atual. No dia da seleção de pessoas, notamos que todas já tinham um grupo pré-estabelecido e foi muito difícil escolher as habilidades que precisávamos. Um dia antes, os dois tinham criado uma ideia durante o decorrer do dia e chegaram a conclusão de praticamente toda a mecânica que seria imposta no projeto, faltando apenas os detalhes e encaixe de ideias sólidas. Inicialmente decidimos escolher um gênero que não tínhamos abordado no decorrer do curso, o estilo de jogo [Roguelike](https://pt.wikipedia.org/wiki/Roguelike)  Dungeons, que por sua vez, também foi o estilo utilizado por grande maioria das outras equipes. O grupo atual foi formado no ultimo minuto, onde o Laelsom Junior foi escolhido para ser o ilustrador, mas ainda faltavam dois para estarmos completos. Decidimos visar o que realmente precisávamos, então a Sabrynna mencionou que não queria mexer com documentação, por tanto o Eric foi escolhido para tal função. O Renan foi o que restou na seleção de pessoas e preencheu a equipe.  Sabíamos que não tínhamos um grupo técnico e poderíamos considerar ele bem fraco comparado aos demais, afinal apenas Jordan e Sabrynna eram eficientes em diversas funções, então fazer o grupo funcionar como um só, era um desafio a ser explorado logo de inicio. 
@@ -39,5 +38,5 @@ O Scrum Master é responsável por ajudar a todos os envolvidos a entender e abr
 Na metodologia Scrum é definido o papel do Time de Scrum, que é simplesmente a junção de todas essas pessoas em uma equipe multidisciplinar e são responsáveis pela concepção, construção e testes do produto final do projeto. Durante os Sprints, esse setor é visado por todos, onde sempre nos separamos em pequenas equipes para efetuar as atividades, porém grande parte das equipes é composta por Renan, Junior e Eric, os três compõem o Setor Criativo. 
 
 ### Fluxograma 
-No inicio do projeto, Jordan Savio e Sabrynna criaram um documento em forma de fluxograma, com a idéia de explicar para a equipe o que eles deveriam fazer no projeto, como se fosse um quadro Kanban Scrum.
-
+No inicio do projeto, Jordan Savio e Sabrynna criaram um documento em forma de fluxograma, com a idéia de explicar para a equipe o que eles deveriam fazer no decorrer dos meses, como se fosse um quadro Kanban Scrum.
+![](https://i.imgur.com/ZnWG8R9.jpg)
