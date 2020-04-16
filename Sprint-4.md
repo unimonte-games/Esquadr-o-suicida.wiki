@@ -170,5 +170,7 @@ O Nome do jogo foi realmente algo muito difícil e levou mais ou menos uma hora 
 Depois conversamos sobre o fato de ser um jogo Roguelike e era preciso ter um nome que lembrasse o principal do nosso jogo, como se fosse uma metáfora. Então analisamos que o principal do nosso jogo era a mecânica e não a história em si. Buscamos diversas referencias e um bom exemplo foi  _Risk of Rain_  que significa "risco de chuva", onde remete diretamente uma metáfora a sua mecânica de inimigos que literalmente surgem do nada durante o jogo o tempo todo, além de que quanto mais você demora pra passar os níveis, mais difícil fica, como se uma tempestade aumentasse. Ao final, analisamos tudo que fizemos que escolhemos o nome **_Double Survive_** como o titulo do jogo, focando em duas coisas : _Double_ seria uma referencia ao tipo de jogabilidade principal que é a estratégia em dupla, outrora  _Survive_  remete ao roteiro e a mecânica roguelike, sobre eles terem que sobreviver a todas os problemas. 
 
 ### Planejamento para o Sprint 5
-
+* **Jordan** : Programação [Keys, StartMap e RandomRoom]
+* **Sabrynna** e **Eric** : Lista de Objetos 2
+* **Laelson Junior** : Conceitos V3
 
