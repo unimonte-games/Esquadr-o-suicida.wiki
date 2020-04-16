@@ -110,6 +110,6 @@ Inicialmente tivemos que resolver um grande problema com as pastas vazias na tra
 * **Sabrynna** e **Eric** - Atualizar a Lista 1 e Criar a Lista 2
 * **Laelson Junior** - Conceitos dos Inimigos V2
 
-_Obs _: O Renan estava faltando muito e raramente conversava com o grupo, também estava sem comunicação online. 
+_Obs : O Renan estava faltando muito e raramente conversava com o grupo, também estava sem comunicação online._
 
 
