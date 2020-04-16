@@ -48,9 +48,9 @@ Foram feitos diversos conceitos nessa semana, confira :
 O Grupo também começou a ter algumas idéias sobre como os inimigos iriam agir no jogo, mas deixamos isso para quando os conceitos fossem terminados. 
 
 Algumas idéias do Junior : 
-* **Lata de Lixo** - "A lata de lixo eu pensei em um inimigo com um golpe que desse muito dano mais tivesse muita vida"
-* **Cão Planta**- "Esse minha ideia era fazer um cachorro robo com um planta em volta dele , eu só não desenhei ele como robo por que ia demorar muito e eu precisava fazer mais inimigos , a ideia é ele ser rápido e dar muito dano porém pouca vida"
-* **Robô de Elite** - "Esse seria outro robo com a mesma ideia do primeiro que é meio aranha , um inimigo de velocidade média porém com mais vida"
+* **Lata de Lixo** - _"A lata de lixo eu pensei em um inimigo com um golpe que desse muito dano mais tivesse muita vida"_
+* **Cão Planta**- _"Esse minha ideia era fazer um cachorro robo com um planta em volta dele , eu só não desenhei ele como robo por que ia demorar muito e eu precisava fazer mais inimigos , a ideia é ele ser rápido e dar muito dano porém pouca vida"_
+* **Robô de Elite** - _"Esse seria outro robo com a mesma ideia do primeiro que é meio aranha , um inimigo de velocidade média porém com mais vida"_
 
 ### Possíveis idéias de modificações 
 Após receber os conceitos V1 dos inimigos, resolvemos pensar em algumas atualizações para o próximo sprint.
