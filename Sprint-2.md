@@ -89,7 +89,7 @@ Fizemos uma reunião para decidir todos os Modelos 3D do Laboratório.  Todos do
 
 A Escolha de não modelar, foi para acelerar a produtividade do grupo e também, resolvemos adiantar isso, para dar tempo do Junior terminar os conceitos dos Inimigos a tempo deles serem modelados, pois para criarmos os primeiros BluePrints era preciso muitas versões. 
 
-### Atividades para o Sprint 3 : 
+### Planejamento para o Sprint 3 : 
 
 * **Jordan** : Base dos scripts de Portas e jogabilidade do Level Design
 * **Sabrynna** e **Eric** : Objetos de Cenario 1 
