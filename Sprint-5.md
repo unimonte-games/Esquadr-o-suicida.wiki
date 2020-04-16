@@ -123,6 +123,6 @@ Lista feita pelo Eric
 
 ### Planejamento do Sprint 6 
 * **Jordan** :  Teste Geral de todas as mecânicas feitas na Fase 1, Arte do Inimigo 1.
-* **Sabrynna** : Lista Extra de Objetos, Modelagem do Inimigo 1, 
+* **Sabrynna** : Lista Extra de Objetos, Modelagem do Inimigo 1.
 * **Laelson Junior** - Conceitos V3.
 * **Eric** - Preparativos para a apresentação do Estúdio. 
