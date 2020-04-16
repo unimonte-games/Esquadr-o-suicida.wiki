@@ -1,6 +1,6 @@
 
 ### Escolha de Grupo
- O grupo inicial era apenas Jordan e Sabrynna, pois eles sempre fazem os projetos juntos e foi  partir deles que surgiu a equipe atual. No dia da seleção de pessoas, notamos que todas já tinham um grupo pré-estabelecido e foi muito difícil escolher as habilidades que precisávamos. Um dia antes, os dois tinham criado uma ideia durante o decorrer do dia e chegaram a conclusão de praticamente toda a mecânica que seria imposta no projeto, faltando apenas os detalhes e encaixe de ideias sólidas. Inicialmente decidimos escolher um gênero que não tínhamos abordado no decorrer do curso, o estilo de jogo [Roguelike](https://pt.wikipedia.org/wiki/Roguelike)  Dungeons, que por sua vez, também foi o estilo utilizado por grande maioria das outras equipes. O grupo atual foi formado no ultimo minuto, onde o Laelsom Junior foi escolhido para ser o ilustrador, mas ainda faltavam dois para estarmos completos. Decidimos visar o que realmente precisávamos, então a Sabrynna mencionou que não queria mexer com documentação, por tanto o Eric foi escolhido para tal função. O Renan foi o que restou na seleção de pessoas e preencheu a equipe.  Sabíamos que não tínhamos um grupo técnico e poderíamos considerar ele bem fraco comparado aos demais, afinal apenas Jordan e Sabrynna eram eficientes em diversas funções, então fazer o grupo funcionar como um só, era um desafio a ser explorado logo de inicio. 
+ O grupo inicial era apenas Jordan e Sabrynna, pois eles sempre fazem os projetos juntos e foi  partir deles que surgiu a equipe atual. No dia da seleção de pessoas, notamos que todas já tinham um grupo pré-estabelecido e foi muito difícil escolher as habilidades que precisávamos. Um dia antes, os dois tinham criado uma ideia durante o decorrer do dia e chegaram a conclusão de praticamente toda a mecânica que seria imposta no projeto, faltando apenas os detalhes e encaixe de ideias sólidas. Inicialmente decidimos escolher um gênero que não tínhamos abordado no decorrer do curso, o estilo de jogo [Roguelike](https://pt.wikipedia.org/wiki/Roguelike)  Dungeons, que por sua vez, também foi o estilo utilizado por grande maioria das outras equipes. O grupo atual foi formado no ultimo minuto, onde o Laelson Junior foi escolhido para ser o ilustrador, mas ainda faltavam dois para estarmos completos. Decidimos visar o que realmente precisávamos, então a Sabrynna mencionou que não queria mexer com documentação com o intuito de focar o seu tempo na área de Modelagem 3D, por tanto o Eric foi escolhido para tal função. O Renan foi o que restou na seleção de pessoas e preencheu a equipe.  Sabíamos que não tínhamos um grupo técnico e poderíamos considerar ele bem fraco comparado aos demais, afinal apenas Jordan e Sabrynna eram eficientes em diversas funções, então fazer o grupo funcionar como um só, era um desafio a ser explorado logo de inicio. 
 
 ### Metodologia Scrum
 A metodologia Scrum Agile propõe que um projeto seja dividido em diversos (pequenos) ciclos de atividades, com reuniões frequentes para que a equipe possa alinhar o que vem fazendo e pensar formas de melhorar o processo com agilidade.
@@ -39,4 +39,23 @@ Na metodologia Scrum é definido o papel do Time de Scrum, que é simplesmente a
 
 ### Fluxograma 
 No inicio do projeto, Jordan Savio e Sabrynna criaram um documento em forma de fluxograma, com a idéia de explicar para a equipe o que eles deveriam fazer no decorrer dos meses, como se fosse um quadro Kanban Scrum.
-![](https://i.imgur.com/ZnWG8R9.jpg)
+![](https://i.imgur.com/8okigpR.jpg)
+
+### Transição de Dados
+O GitKraken é uma interface gráfica para Git desenvolvida pela Axosoft. Esse produto tem uma interface simples e bem intuitiva. O uso dessa ferramenta foi tema de debate na primeira semana de reuniões, pois grande parte das pessoas da sala, costumavam ter problemas, inclusive os próprios membros do projeto. Pensando em buscar experiencia para o mercado de trabalho, a utilidade foi aceita por todas, tornando o objetivo do grupo buscar eficiência e continuidade das atualizações por meio dessa ferramenta, tornando o desenrolar dos sprints mais dinâmico e seguro. 
+![](https://i.imgur.com/fpoK0Jk.png)
+### Versão e Tags
+O Principal aspecto utilizado na organização geral do projeto usando a plataforma Git, foi a ideia de separar os envios com títulos intuitivos, misturando o número de versão com a informação de Tag indicando qual tipo de atualização ocorre naquela ação. 
+![](https://i.imgur.com/sjWsbpx.png)
+
+O uso das Tags é feito após a disseminação da versão, confira quais utilizamos : 
+* **Sem Tag** - Atualização de Programação. Eles precisam ser preenchidos com nome da ação ou Script. _Ex. : 2.1 - Door Controller._
+* **M3D** - Atualização de Modelagem 3D, é preciso preencher qual modelo está Adicionando. _Ex. : 3.14.3 - M3D - Door 3_
+* **A3D** - Atualização de Modelagem 3D Adicional, fora das listas, sendo opção do membro da equipe. _Ex. : 1.19.1 - A3D - Book _ 
+* **E3D** - Atualização de Modelagem 3D Adicional da lista Extra. _Ex. : 4.5.17 - E3D - Sword 17 _
+* **Dinamic Item** - Quando a Mecânica de Itens com Lógica Diferenciada é adicionado. _ Ex. : 1.10 -  Dinamic Item - Car _ 
+* **Item** - Quando é adicionado algum Item ao Jogo. _ Ex. 2.67 - Item - Pistol _
+* **Testing** - Nos momentos de teste, informamos para a equipe o que está sendo testado de forma fixa. _Ex. : 4.1 - Testing - Character Combat_
+* **GitHub** - Quando alguma opção do Git Hub é atualizada. _Ex. : 1.0 - GitHub - Sprint 1_
+
+O uso desse sistema é para padronizar e organizar ao máximo as atualizações na plataforma Git Hub. 
