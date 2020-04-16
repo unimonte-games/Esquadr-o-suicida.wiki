@@ -18,6 +18,7 @@ Na metodologia Scrum existe o termo Product Backlog que é o nome dado para o co
 * Fase 2 - Elaboração das Mecânicas [Sprint 6 ao 10]
 * Fase 3 - Jogabilidade e Testes [Sprint 11 ao 15]
 * Fase 4 - Polimento e  Finalização [Sprint 16 ao 20]
+
 ### Reuniões de Atividades
 Como não tínhamos uma equipe tão aplicada ou focada, era necessário aplicar o Sprint Planning Meeting que são reuniões periódicas que acontecem no início de cada sprint, ou ciclo, para planejar e priorizar os itens do Product Backlog ou fase que serão desenvolvidos naquele período. Utilizamos o WhatsApp para fazer esse tipo de investida, tiramos dúvidas por mensagem no grupo ou privado, caso seja preciso, fazemos ligações ou chamadas de video no Google Meet para resolver problemas específicos. Após a meta ser cumprida, fazemos a reunião pra analisar tudo que foi feito.
 ### Reuniões Diárias
@@ -39,13 +40,16 @@ Na metodologia Scrum é definido o papel do Time de Scrum, que é simplesmente a
 
 ### Fluxograma 
 No inicio do projeto, Jordan Savio e Sabrynna criaram um documento em forma de fluxograma, com a idéia de explicar para a equipe o que eles deveriam fazer no decorrer dos meses, como se fosse um quadro Kanban Scrum.
+
 ![](https://i.imgur.com/8okigpR.jpg)
 
 ### Transição de Dados
 O GitKraken é uma interface gráfica para Git desenvolvida pela Axosoft. Esse produto tem uma interface simples e bem intuitiva. O uso dessa ferramenta foi tema de debate na primeira semana de reuniões, pois grande parte das pessoas da sala, costumavam ter problemas, inclusive os próprios membros do projeto. Pensando em buscar experiencia para o mercado de trabalho, a utilidade foi aceita por todas, tornando o objetivo do grupo buscar eficiência e continuidade das atualizações por meio dessa ferramenta, tornando o desenrolar dos sprints mais dinâmico e seguro. 
+
 ![](https://i.imgur.com/fpoK0Jk.png)
 ### Versão e Tags
 O Principal aspecto utilizado na organização geral do projeto usando a plataforma Git, foi a ideia de separar os envios com títulos intuitivos, misturando o número de versão com a informação de Tag indicando qual tipo de atualização ocorre naquela ação. 
+
 ![](https://i.imgur.com/sjWsbpx.png)
 
 O uso das Tags é feito após a disseminação da versão, confira quais utilizamos : 
