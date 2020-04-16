@@ -1,1 +1,0 @@
-Tudo o que aconteceu no Sprint 1
