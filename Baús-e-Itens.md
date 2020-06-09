@@ -1,1 +1,11 @@
 Tudo sobre os itens
+![](https://imgur.com/AN3iKxn.png)
+![](https://imgur.com/MqxsncV.png)
+![](https://imgur.com/vlBvbLn.png)
+![](https://imgur.com/4eqhp4i.png)
+![](https://imgur.com/FtJMzxl.png)
+![](https://imgur.com/ezFqjkL.png)
+![](https://imgur.com/FPw4NIT.png)
+![](https://imgur.com/wb9Nzv9.png)
+![](https://imgur.com/tzu0UMD.png)
+![](https://imgur.com/yfOiP8U.png)
