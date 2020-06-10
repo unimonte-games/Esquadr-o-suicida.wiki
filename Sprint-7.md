@@ -1,11 +1,11 @@
 ### Esperado para o Sprint 6
-* [x] * **Jordan**  : Start Room, Trap/ Bonus, randomMap, Final Level, Scene Gameplay Teste, Level Editor.
-* [x] * **Sabrynna** : Modelagem do Inimigo 1 e 2
-* [x] * **Laelson Junior** : Conceitos V3.
-* [x] * **Eric** : Pesquisa de Ideias para as roupas dos personagens.
-* [x] * **Eric, Junior e Renan** : Lista de Itens 2 e Lista de Ataque dos inimigos.
-* [x] * **Renan** : Lista de Falas dos Personagens. 
-* [x] * **Todos** : Ideias para SoundTrack.
+* [x] **Jordan**  : Start Room, Trap/ Bonus, randomMap, Final Level, Scene Gameplay Teste, Level Editor.
+* [x] **Sabrynna** : Modelagem do Inimigo 1 e 2
+* [x] **Laelson Junior** : Conceitos V3.
+* [x] **Eric** : Pesquisa de Ideias para as roupas dos personagens.
+* [x] **Eric, Junior e Renan** : Lista de Itens 2 e Lista de Ataque dos inimigos.
+* [x] **Renan** : Lista de Falas dos Personagens. 
+* [x] **Todos** : Ideias para SoundTrack.
 
 ### Spawn Dinamic 
 O jogo precisava sair do tédio e também do robótico, por tanto a criação de um spawn de posições aleatório de acordo com cada mapa era necessário para a movimentação fluente dos inimigos, com isso, eles jamais iriam "sair" da marcação do mapa atual, pois sempre estariam andando pelas demarcações aleatória.
