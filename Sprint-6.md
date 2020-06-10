@@ -5,7 +5,7 @@
 * [x] **Eric** : Preparativos para a apresentação do Estúdio. 
 
 
-#### Lista Extra
+### Lista Extra
 Começando a semana, foi adicionado mais de quinze novos modelos na lista extra, onde foi escolhidos livremente pela sabrynna. A ideia dessa lista é adicionar coisas que não foram listadas na reunião. 
 
 ### Ilustração 
