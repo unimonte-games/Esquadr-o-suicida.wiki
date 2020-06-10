@@ -1,4 +1,4 @@
-### Esperado para o Sprint 6
+### Esperado para o Sprint 7
 * [x] **Jordan**  : Start Room, Trap/ Bonus, randomMap, Final Level, Scene Gameplay Teste, Level Editor.
 * [x] **Sabrynna** : Modelagem do Inimigo 1 e 2
 * [x] **Laelson Junior** : Conceitos V3.
