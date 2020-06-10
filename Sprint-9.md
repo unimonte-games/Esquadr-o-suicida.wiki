@@ -139,7 +139,7 @@ Bom, a planta ainda precisava de atualizações, mas após ser encerrada criamos
 ### Soundtrack
 A lista 2 das musicas foi criada com mais 19 faixas. Com tudo o jogo já tinha uma excelente trilha sonora para alegrar a partida. 
 
-### Planejamento do Sprint 9
+### Planejamento do Sprint 10
 * **Jordan**  : Shop, Itens Dinâmicos, Portas, IA dos inimigos, Personagem.
 * **Sabrynna** :  Modelagem - Finalizar Inimigos  2 a 5 e começar 6 a 10.
 * **Eric** e **Renan** :  Lista 3 de Itens.
