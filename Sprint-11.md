@@ -36,7 +36,7 @@ Enquanto tudo estava sendo feito ao mesmo tempo, sistema de armas, sons das arma
 ### Modelagem 
 Nesse tempo agitado, a sabrynna estava polindo os próximos modelos e por tanto, precisava de mais tempo, afinal era diversos. 
 
-### Planejamento do Sprint 11
+### Planejamento do Sprint 12
 * **Jordan**  :  Game Design, Level Design, Sons, Inimigos IA.
 * **Sabrynna** :  Modelagem de inimigos e Personagem. Texturização de todos os objetos. 
 * **Eric**:  Lista de Sons 2
